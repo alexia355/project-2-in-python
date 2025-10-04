@@ -1,0 +1,23 @@
+# paragraph.py
+def main():
+    paragraph = """
+Hello everyone! My name is Alexia.
+I am learning programming and exploring new technologies. 
+I enjoy solving problems and building small projects in Python.
+"""
+    print(paragraph)
+
+print("Thank you for reading my paragraph!")
+
+    response = input("Did you enjoy reading this paragraph? (yes/no): ")
+    
+    # Respond based on user input
+    if response.lower() == "yes":
+        print("Great! I'm glad you like it 😊")
+    elif response.lower() == "no":
+        print("No worries! I’ll try to improve next time 😅")
+    else:
+        print("Thanks for your feedback!")
+
+main()
+    
