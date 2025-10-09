@@ -13,11 +13,12 @@ print("Thank you for reading my paragraph!")
     
     # Respond based on user input
     if response.lower() == "yes":
-        print("Great! I'm glad you like it 😊")
+        print("Great!")
     elif response.lower() == "no":
-        print("No worries! I’ll try to improve next time 😅")
+        print("No worries!")
     else:
         print("Thanks for your feedback!")
 
 main()
+
     
