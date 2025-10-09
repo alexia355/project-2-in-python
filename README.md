@@ -1,2 +1,2 @@
-This is a small Python project that prints a short paragraph about the me and interacts with the user. 
+This is a small Python project that prints a short paragraph about me and interacts with the user. 
 After displaying the paragraph, the program asks the user a question and responds based on the input.
